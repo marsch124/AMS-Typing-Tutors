@@ -11,24 +11,44 @@
 		09BFFEC5AEB5316AA2159FE9 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB1F7A362F041461D9CBE3DA /* StatisticsView.swift */; };
 		0B3D4E65C14607BDA8228F47 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0ADB755F1FCE361DF251788 /* KeyboardView.swift */; };
 		0CAF55C64092B031F3D93B43 /* AMSIcons in Frameworks */ = {isa = PBXBuildFile; productRef = 1160735F22DC90823D9288CF /* AMSIcons */; };
+		145A866F7A3A05252EA2D217 /* guide-lesson-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 1E3A292940EFB94AAC9657F7 /* guide-lesson-night.png */; };
 		14BDBC03CA4FD84E01500411 /* WhatsNew.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D689D1C66D32D3904D06E33 /* WhatsNew.swift */; };
 		16827F96A4A995349A397F3C /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91604C2ACF57EBC47F6B2F97 /* AppModel.swift */; };
 		1F6FB3DF96DB43A66704F58A /* ArcadeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546A0201741851D5800220A0 /* ArcadeViews.swift */; };
+		37E0BE51BFD82559D9035872 /* guide-settings-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 4C285425D9A0FD9ABA4A4F5E /* guide-settings-night.png */; };
+		3F802A617A7BF1E64A460C7E /* guide-arcade-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 980DAF621979BF601A3E7AA9 /* guide-arcade-night.png */; };
+		492604BEFC910065BB3E24E6 /* guide-ghost-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 02E5DF5B6E95A3D869CF3DFE /* guide-ghost-night.png */; };
+		4C2A4C0A31E797C0BE5D2753 /* guide-ghost-day.png in Resources */ = {isa = PBXBuildFile; fileRef = D81C95430153C6453BF44B0E /* guide-ghost-day.png */; };
+		52257608C75B2CAE40856DA2 /* guide-arcade-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 120C35850B9000F80197E803 /* guide-arcade-day.png */; };
 		53180FAD328A806991F29E42 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFCB344AB924695D5F0E9C06 /* RootView.swift */; };
+		63CAB9FF2FBE45411ED2D4B3 /* guide-falling-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 797D6985C866E01C81DCB2D3 /* guide-falling-night.png */; };
+		65A4026D02254FFCA1CC56CA /* guide-practice-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 1C7C443C4FA2F4EF059EC9D1 /* guide-practice-day.png */; };
+		6C495A16C440D5C59E63F88E /* guide-lesson-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 2A9E495BEDDA9F9A809437D2 /* guide-lesson-day.png */; };
 		721123E2ACE602BC9C58AFD6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E9CBC6C3A77A5694E4E932 /* SettingsView.swift */; };
+		72BBD8DC55DF4D5E99365E39 /* guide-settings-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 82B95A357713B85F394AEADF /* guide-settings-day.png */; };
+		78974A675AB51158E75493C0 /* guide-statistics-night.png in Resources */ = {isa = PBXBuildFile; fileRef = DBC57CDA558A8F164C939ADB /* guide-statistics-night.png */; };
 		8623871BF92295E9018EB36A /* PictureMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6790FD09391D214133BAA10 /* PictureMode.swift */; };
+		889A96B7970081AE548F4733 /* guide-result-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 022571D3BE890F789918E91E /* guide-result-day.png */; };
+		9CDF75F86BEA92F142B20DB0 /* guide-falling-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 8080F77C531259BCD6165414 /* guide-falling-day.png */; };
+		A15F01E8B357FEDD591C65C5 /* guide-result-night.png in Resources */ = {isa = PBXBuildFile; fileRef = B55D2320D711A324ABE0CD25 /* guide-result-night.png */; };
 		A8B803F203272554DB38E48A /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D5BB946326D7F51D030E0432 /* AppIcon.icon */; };
 		A9903C3C15C7BD65827E73C1 /* TypingTutorsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B7EAC1DDD827AF514B2BF1 /* TypingTutorsUITests.swift */; };
 		AAFA4792F27A5D8B3BE14842 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9B5E1DB6422221D19D3BE2B /* Look.swift */; };
+		B03D889BC56837A1FB94A981 /* guide-today-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 35AD4701401C8D8BFB92AFC2 /* guide-today-night.png */; };
 		B2CE53A511357C0ECB3E1F09 /* TypingStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF23180CF2E61EA9C7E0C9D7 /* TypingStage.swift */; };
+		B3F1ADFBBA4BECF21F1F846E /* guide-learn-night.png in Resources */ = {isa = PBXBuildFile; fileRef = 69266B6BA4E7C92FBA631BB2 /* guide-learn-night.png */; };
+		C1335E157A42B41FE2F80686 /* guide-practice-night.png in Resources */ = {isa = PBXBuildFile; fileRef = C2B0F78DD1905112CDBF7F8C /* guide-practice-night.png */; };
+		C6C4F8DFCC7D583E0893A25B /* guide-learn-day.png in Resources */ = {isa = PBXBuildFile; fileRef = A225E15D56F92FD2CBF65201 /* guide-learn-day.png */; };
 		D0833C3D7BB83191FCCEF4B7 /* WhatsNewText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7269B4C551F17B5A936AEB56 /* WhatsNewText.swift */; };
 		D13D9EC910BDD0D8B9D4BAA8 /* TypingCore in Frameworks */ = {isa = PBXBuildFile; productRef = 598F9CF576EDEFD542BBA783 /* TypingCore */; };
+		D2F047BC163ECE057D2CD2B6 /* guide-today-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A3A7508305F61CF58D08F2D /* guide-today-day.png */; };
 		DB7727CEB7F37FC58F4B4D36 /* TypingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622DB0417F136A54317BE344 /* TypingScreen.swift */; };
 		E72B14DBFFEC3DF13C2DD041 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8AE5542D039EB142DC95CB /* Sound.swift */; };
 		E975FC423902833F82CDDC81 /* GuideText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 935B88AC5D647B15537BCD15 /* GuideText.swift */; };
 		EB05488297D707535FD726C3 /* MainPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = F56906784E90129CE3EE8D1E /* MainPages.swift */; };
 		F4DB0D639471F88226ED3AAC /* TypingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E007342D1EB219881263F33 /* TypingSession.swift */; };
 		F57920521A4B586541D543C5 /* Guide.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF870B9C1B68808261DABD7 /* Guide.swift */; };
+		FE6D808C59BBA1F7FAE22F55 /* guide-statistics-day.png in Resources */ = {isa = PBXBuildFile; fileRef = 4E716B0E92D1557B5A483E8A /* guide-statistics-day.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -42,25 +62,45 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		022571D3BE890F789918E91E /* guide-result-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-result-day.png"; sourceTree = "<group>"; };
+		02E5DF5B6E95A3D869CF3DFE /* guide-ghost-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-ghost-night.png"; sourceTree = "<group>"; };
 		0D689D1C66D32D3904D06E33 /* WhatsNew.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNew.swift; sourceTree = "<group>"; };
+		120C35850B9000F80197E803 /* guide-arcade-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-arcade-day.png"; sourceTree = "<group>"; };
+		1C7C443C4FA2F4EF059EC9D1 /* guide-practice-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-practice-day.png"; sourceTree = "<group>"; };
+		1E3A292940EFB94AAC9657F7 /* guide-lesson-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-lesson-night.png"; sourceTree = "<group>"; };
 		24EDB1349BD65D4670188C52 /* AMSTypingTutorsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AMSTypingTutorsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A9E495BEDDA9F9A809437D2 /* guide-lesson-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-lesson-day.png"; sourceTree = "<group>"; };
 		2FD69AFE1A814385CFD296A8 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = Core; sourceTree = SOURCE_ROOT; };
+		35AD4701401C8D8BFB92AFC2 /* guide-today-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-today-night.png"; sourceTree = "<group>"; };
+		4C285425D9A0FD9ABA4A4F5E /* guide-settings-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-settings-night.png"; sourceTree = "<group>"; };
+		4E716B0E92D1557B5A483E8A /* guide-statistics-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-statistics-day.png"; sourceTree = "<group>"; };
 		546A0201741851D5800220A0 /* ArcadeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcadeViews.swift; sourceTree = "<group>"; };
 		5E007342D1EB219881263F33 /* TypingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingSession.swift; sourceTree = "<group>"; };
 		611C2AEA4E0272A09C5AB649 /* AMSTypingTutors.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AMSTypingTutors.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		622DB0417F136A54317BE344 /* TypingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingScreen.swift; sourceTree = "<group>"; };
+		69266B6BA4E7C92FBA631BB2 /* guide-learn-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-learn-night.png"; sourceTree = "<group>"; };
 		6D8AE5542D039EB142DC95CB /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
 		7269B4C551F17B5A936AEB56 /* WhatsNewText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNewText.swift; sourceTree = "<group>"; };
+		797D6985C866E01C81DCB2D3 /* guide-falling-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-falling-night.png"; sourceTree = "<group>"; };
+		8080F77C531259BCD6165414 /* guide-falling-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-falling-day.png"; sourceTree = "<group>"; };
+		82B95A357713B85F394AEADF /* guide-settings-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-settings-day.png"; sourceTree = "<group>"; };
+		8A3A7508305F61CF58D08F2D /* guide-today-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-today-day.png"; sourceTree = "<group>"; };
 		91604C2ACF57EBC47F6B2F97 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		935B88AC5D647B15537BCD15 /* GuideText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideText.swift; sourceTree = "<group>"; };
+		980DAF621979BF601A3E7AA9 /* guide-arcade-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-arcade-night.png"; sourceTree = "<group>"; };
+		A225E15D56F92FD2CBF65201 /* guide-learn-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-learn-day.png"; sourceTree = "<group>"; };
 		AB1F7A362F041461D9CBE3DA /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
 		AC8C87B8084D8BC02C704940 /* LayoutReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutReader.swift; sourceTree = "<group>"; };
+		B55D2320D711A324ABE0CD25 /* guide-result-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-result-night.png"; sourceTree = "<group>"; };
 		B6790FD09391D214133BAA10 /* PictureMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureMode.swift; sourceTree = "<group>"; };
 		BF23180CF2E61EA9C7E0C9D7 /* TypingStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingStage.swift; sourceTree = "<group>"; };
+		C2B0F78DD1905112CDBF7F8C /* guide-practice-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-practice-night.png"; sourceTree = "<group>"; };
 		C4B7EAC1DDD827AF514B2BF1 /* TypingTutorsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingTutorsUITests.swift; sourceTree = "<group>"; };
 		D0ADB755F1FCE361DF251788 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
 		D1E9CBC6C3A77A5694E4E932 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		D5BB946326D7F51D030E0432 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		D81C95430153C6453BF44B0E /* guide-ghost-day.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-ghost-day.png"; sourceTree = "<group>"; };
+		DBC57CDA558A8F164C939ADB /* guide-statistics-night.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "guide-statistics-night.png"; sourceTree = "<group>"; };
 		DEF870B9C1B68808261DABD7 /* Guide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Guide.swift; sourceTree = "<group>"; };
 		F56906784E90129CE3EE8D1E /* MainPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainPages.swift; sourceTree = "<group>"; };
 		F9B5E1DB6422221D19D3BE2B /* Look.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
@@ -103,6 +143,7 @@
 			isa = PBXGroup;
 			children = (
 				D5BB946326D7F51D030E0432 /* AppIcon.icon */,
+				8CD2BD83EFD14DE9D98EB9D5 /* Guide */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -114,6 +155,33 @@
 				A80A75B759A805B5576333BE /* Sources */,
 			);
 			path = App;
+			sourceTree = "<group>";
+		};
+		8CD2BD83EFD14DE9D98EB9D5 /* Guide */ = {
+			isa = PBXGroup;
+			children = (
+				120C35850B9000F80197E803 /* guide-arcade-day.png */,
+				980DAF621979BF601A3E7AA9 /* guide-arcade-night.png */,
+				8080F77C531259BCD6165414 /* guide-falling-day.png */,
+				797D6985C866E01C81DCB2D3 /* guide-falling-night.png */,
+				D81C95430153C6453BF44B0E /* guide-ghost-day.png */,
+				02E5DF5B6E95A3D869CF3DFE /* guide-ghost-night.png */,
+				A225E15D56F92FD2CBF65201 /* guide-learn-day.png */,
+				69266B6BA4E7C92FBA631BB2 /* guide-learn-night.png */,
+				2A9E495BEDDA9F9A809437D2 /* guide-lesson-day.png */,
+				1E3A292940EFB94AAC9657F7 /* guide-lesson-night.png */,
+				1C7C443C4FA2F4EF059EC9D1 /* guide-practice-day.png */,
+				C2B0F78DD1905112CDBF7F8C /* guide-practice-night.png */,
+				022571D3BE890F789918E91E /* guide-result-day.png */,
+				B55D2320D711A324ABE0CD25 /* guide-result-night.png */,
+				82B95A357713B85F394AEADF /* guide-settings-day.png */,
+				4C285425D9A0FD9ABA4A4F5E /* guide-settings-night.png */,
+				4E716B0E92D1557B5A483E8A /* guide-statistics-day.png */,
+				DBC57CDA558A8F164C939ADB /* guide-statistics-night.png */,
+				8A3A7508305F61CF58D08F2D /* guide-today-day.png */,
+				35AD4701401C8D8BFB92AFC2 /* guide-today-night.png */,
+			);
+			path = Guide;
 			sourceTree = "<group>";
 		};
 		A80A75B759A805B5576333BE /* Sources */ = {
@@ -249,6 +317,26 @@
 			buildActionMask = 2147483647;
 			files = (
 				A8B803F203272554DB38E48A /* AppIcon.icon in Resources */,
+				52257608C75B2CAE40856DA2 /* guide-arcade-day.png in Resources */,
+				3F802A617A7BF1E64A460C7E /* guide-arcade-night.png in Resources */,
+				9CDF75F86BEA92F142B20DB0 /* guide-falling-day.png in Resources */,
+				63CAB9FF2FBE45411ED2D4B3 /* guide-falling-night.png in Resources */,
+				4C2A4C0A31E797C0BE5D2753 /* guide-ghost-day.png in Resources */,
+				492604BEFC910065BB3E24E6 /* guide-ghost-night.png in Resources */,
+				C6C4F8DFCC7D583E0893A25B /* guide-learn-day.png in Resources */,
+				B3F1ADFBBA4BECF21F1F846E /* guide-learn-night.png in Resources */,
+				6C495A16C440D5C59E63F88E /* guide-lesson-day.png in Resources */,
+				145A866F7A3A05252EA2D217 /* guide-lesson-night.png in Resources */,
+				65A4026D02254FFCA1CC56CA /* guide-practice-day.png in Resources */,
+				C1335E157A42B41FE2F80686 /* guide-practice-night.png in Resources */,
+				889A96B7970081AE548F4733 /* guide-result-day.png in Resources */,
+				A15F01E8B357FEDD591C65C5 /* guide-result-night.png in Resources */,
+				72BBD8DC55DF4D5E99365E39 /* guide-settings-day.png in Resources */,
+				37E0BE51BFD82559D9035872 /* guide-settings-night.png in Resources */,
+				FE6D808C59BBA1F7FAE22F55 /* guide-statistics-day.png in Resources */,
+				78974A675AB51158E75493C0 /* guide-statistics-night.png in Resources */,
+				D2F047BC163ECE057D2CD2B6 /* guide-today-day.png in Resources */,
+				B03D889BC56837A1FB94A981 /* guide-today-night.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

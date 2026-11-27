@@ -24,4 +24,8 @@ Draws every page with invented values, by day and by night (`<name>-day.png`, `<
 `~/Library/Application Support/AMS Typing Tutors/progress.json`, with a safety copy each day (the last 7) in `Safety copies`. Nothing leaves the Mac.
 
 ## Credits
-Word lists: the 1,000 most common English and Swedish words (`Core/Sources/TypingCore/Resources/words-en.txt`, `words-sv.txt`). A `SOURCES.md` with their sources and with the sources of the quotes and book openings is not there yet; add it before the texts are shipped.
+- Word lists (`words-en.txt`, `words-sv.txt`): derived from FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords), based on OpenSubtitles 2018, licensed CC BY-SA 4.0; the two derived lists are shared under the same licence.
+- Quotes: authors who died before 1950, or traditional proverbs (English and Swedish Wikiquote).
+- Book openings: public-domain texts from Project Gutenberg and Swedish Wikisource.
+- Every source, with links: `Core/Sources/TypingCore/Resources/SOURCES.md`.
+- Icons: the AMS Icon Library (github.com/marsch124/AMS-Icons).
