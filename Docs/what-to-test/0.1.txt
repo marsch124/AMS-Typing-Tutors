@@ -1,0 +1,9 @@
+Welcome to the first version of AMS Typing Tutors. Please try:
+- Open Learn and type lesson 1. Do the cursor, the coloured keys and the hands match your fingers?
+- Make a mistake on purpose: the letter should turn red and the cursor should wait.
+- Press Esc to start again and Tab for a new text.
+- Finish a lesson and look at the result card and the stars.
+- Try Practice, then each of the four Arcade games.
+- Open Statistics and Today after a few runs.
+- In Settings, try the key sounds and the daily goal, then open How it works.
+- Tell me if any key shows the wrong letter or finger on your Mac's keyboard.

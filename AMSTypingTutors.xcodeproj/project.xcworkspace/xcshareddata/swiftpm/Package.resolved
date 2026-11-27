@@ -1,0 +1,13 @@
+{
+  "pins" : [
+    {
+      "identity" : "ams-icons",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/marsch124/AMS-Icons",
+      "state" : {
+        "revision" : "9269845fb746861ce9ff6e0fdd51caee2225b53f"
+      }
+    }
+  ],
+  "version" : 2
+}
