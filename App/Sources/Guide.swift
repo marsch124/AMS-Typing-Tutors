@@ -34,6 +34,10 @@ struct GuideView: View {
             Divider()
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    Link("Course: learn it with a practice screen", destination: URL(string: "https://claude.ai/artifact/DjhmuD3iMGdnATN3XF7VBG")!)
+                        .font(.title3.weight(.bold))
+                        .foregroundStyle(Part.learn.colour)
+                        .accessibilityIdentifier("guide-course")
                     ForEach(GuidePart.all) { part in section(part) }
                     SignsSection()
                 }

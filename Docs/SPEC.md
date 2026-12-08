@@ -219,7 +219,7 @@ Space has its own deeper sound in each pack. A soft low sliding tone on a mistak
 | Show the hands | on / off | on |
 | Practice length | 30 s / 1 min / 2 min (on the Practice page) | 60 s |
 
-Also: Keyboard (name, "Read again"), How it works, What's new, Your data (Show in Finder), the version. Every change applies and is saved at once.
+Also: Keyboard (name, "Read again"), How it works (0.1.1: its first line `guide-course` "Course: learn it with a practice screen" opens https://claude.ai/artifact/DjhmuD3iMGdnATN3XF7VBG), What's new, Your data (Show in Finder), the version. Every change applies and is saved at once.
 
 ## 14. Part colours
 Card colours of Learn's four stages: #2F6FEB, #6E56CF, #9B4DDB, #D6409F. Practice sources: words #2FA84F, quotes #F2762E, openings #2F6FEB, weak keys #D6409F. Arcade games: Ghost race #6E56CF, Falling words #2F6FEB, Daily challenge #F2762E, Word sprint #D6409F. Amber for stars #E0A800. Accuracy tiles #2FA84F, time tiles #F08A24, mastery and points #9B4DDB.

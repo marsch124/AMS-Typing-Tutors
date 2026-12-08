@@ -2,6 +2,9 @@ import Foundation
 
 extension Release {
     static let all: [Release] = [
+        Release(version: "0.1.1 (2)", date: "8 December 2026", title: "A course line in How it works", items: [
+            "New: How it works starts with a line, \u{201C}Course: learn it with a practice screen\u{201D}, that opens this app\u{2019}s course in the browser \u{2014} a practice screen where you try every part without touching your own progress.",
+        ]),
         Release(version: "0.1 (1)", date: "27 November 2026", title: "The first version", items: [
             "New: a Mac app that teaches touch typing with all ten fingers, on the keyboard set on your Mac.",
             "New: six pages in a side bar: Today, Learn, Practice, Arcade, Statistics and Settings, with the shortcuts ⌘1 to ⌘6.",
